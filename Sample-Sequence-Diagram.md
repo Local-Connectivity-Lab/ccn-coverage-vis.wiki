@@ -1,5 +1,6 @@
 From http://mermaid.js.org/syntax/sequenceDiagram.html
 
+```mermaid
 sequenceDiagram
     Alice->>Bob: Hello Bob, how are you ?
     Bob->>Alice: Fine, thank you. And you?
@@ -11,3 +12,4 @@ sequenceDiagram
     Alice-xCarl: We are too many
     destroy Bob
     Bob->>Alice: I agree
+```
