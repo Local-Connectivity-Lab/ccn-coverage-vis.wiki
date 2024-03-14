@@ -17,3 +17,21 @@ These commands can be issued using any tools, but CLI is provided here to demons
 7. Otherwise, review the code with the team and address any issues (fix before merging, create a new issue, etc.)
 8. After review, merge the branch to `main` and delete the feature branch (the git branch which implemented the requested feature, **not** `main`).
 9. Deployment should be automatic after the merge to `main`, based on the git actions.
+
+For completeness, a [sequence diagram](https://en.wikipedia.org/wiki/Sequence_diagram) written in [Mermaid](https://mermaid.js.org/syntax/sequenceDiagram.html):
+```mermaid
+sequenceDiagram
+    actor User
+    User->>git: Create new branch and check it out for work
+    User->>IDE: Edit & test
+    User->>IDE: Edit & test
+    User->>IDE: Edit & test
+    IDE->>User: Eureka! It works!
+    User->>git: Commit these edits and push to origin repo
+    User->>git: Create a PR for the changes!
+    actor Reviewers
+    Reviewers->>git: Review and approve PR
+    git->>Reviewers: Approved
+    User->>git: Merge branch to main
+    User->>git: Delete feature branch
+```
