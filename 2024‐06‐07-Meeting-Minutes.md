@@ -18,3 +18,9 @@ Further steps/ questions:
 * I'm not sure how allconnect url is constructed in webscraper too well, not sure how to redesign using the above 2 urls 
 * will also need to edit parameters in api
 * Have not tested using api yet, but just using testing on allconnect and changing the url seems to work
+
+### After Meeting
+* After discussion and experimentation, Refactored AllConnect query to use option (2) above, while keeping the full address API. This was committed to branch New Layout: https://github.com/Aaron8727/Internet-Webscraper-API/tree/New-Layout
+* Discussed variability of data based on different addresses and query methods. FCC site has higher-quality address data than AllConnect, but does not have pricing.
+* Will add a disclaimer for the data, with a link back to the allconnect reference.
+* Will further research data from various sources and URLs to see which mechanism seems most accurate.
