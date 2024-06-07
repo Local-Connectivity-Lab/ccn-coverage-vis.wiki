@@ -3,7 +3,7 @@ Found work around on allconnect website, going to: allconnect.com/local
 and selecting Washington state. This allows us to search without a home address. Use incognito mode to avoid cookie usage, sometimes allconnect saves previously input addresses and skews results.
 
 1. https://www.allconnect.com/local/wa/seattle?zip_code=98195 
-* possible to need as little as:** state**, **city**, and **zip_5**
+* possible to need as little as: **state**, **city**, and **zip_5**
 * doesn't always search for the inputted zip though 
 * somewhat similar to the first allconnect url in api
 
