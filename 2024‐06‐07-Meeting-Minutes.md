@@ -1,3 +1,4 @@
+# Before the meeting
 allconnect url discoveries
 Found work around on allconnect website, going to: allconnect.com/local
 and selecting Washington state. This allows us to search without a home address. Use incognito mode to avoid cookie usage, sometimes allconnect saves previously input addresses and skews results.
