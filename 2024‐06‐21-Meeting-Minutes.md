@@ -1,5 +1,5 @@
 updates
-Melinda: edited FCC link in popup to use longitude and latitude of address on FCC page
+* Melinda: edited FCC link in popup to use longitude and latitude of address on FCC page
 
 During Meeting:
 * went over webscraper code and found that allconnect changed their li tag we are using, pushed new code to github.
